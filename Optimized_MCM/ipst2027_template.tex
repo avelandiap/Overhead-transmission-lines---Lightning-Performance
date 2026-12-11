@@ -1,0 +1,193 @@
+%% ============================================================
+%%  IPST 2027 - International Conference on Power Systems Transients
+%%  Bologna, Italy, June 6-10, 2027
+%%
+%%
+%%  Requires IEEEtran.cls (included in TeX Live / MiKTeX, or
+%%  downloadable from https://ctan.org/pkg/ieeetran).
+%% ============================================================
+
+\documentclass[journal]{IEEEtran}
+
+% ---------- Packages ----------
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{cite}
+\usepackage{url}
+
+\begin{document}
+
+%% ---------- Title ----------
+\title{Title of Your IPST 2027 Paper: Use Sentence Case with Capitalized First Word}
+
+%% ---------- Authors and affiliations ----------
+%% The \thanks command on the first author is the standard IEEE
+%% location for funding / financial support acknowledgment. It is
+%% rendered as a footnote on the first page.
+\author{
+  First~A.~Author,~\IEEEmembership{Member,~IEEE,}
+  Second~B.~Author,
+  and~Third~C.~Author,~\IEEEmembership{Senior~Member,~IEEE}%
+  \thanks{This work was supported in part by the \{Funding Agency Name\}
+  under Grant \{Grant Number\}, and in part by \{Company/Institution Name\}.
+  \textit{(Corresponding author: First A. Author.)}}%
+  \thanks{First A. Author and Third C. Author are with the Department of
+  Electrical Engineering, University Name, City, Postcode, Country
+  (e-mail: first.author@university.edu; third.author@university.edu).}%
+  \thanks{Second B. Author is with Company/Institution Name, City,
+  Postcode, Country (e-mail: second.author@company.com).
+   % funding information goes here 
+  This research was funded by \{Funding Agency Name\}, grant number
+  \{Grant Number\}. \{Add any additional funding sources, fellowships, or
+  in-kind support here.\} The funders had no role in the design of the
+  study; in the collection, analysis, or interpretation of data; in the
+  writing of the manuscript; or in the decision to publish the results.
+  }%
+}
+
+\markboth{Paper submitted to the International Conference on Power Systems Transients (IPST2027) in Bologna, Italy June 6-10, 2027}{}
+
+\maketitle
+
+%% ---------- Abstract ----------
+\begin{abstract}
+This document provides a template, for authors preparing a paper for 
+the IPST 2027 International Conference on Power Systems Transients. 
+The abstract should briefly summarize the motivation, methodology, 
+and main findings of the work in no more than 200 words. 
+Do not include citations, undefined abbreviations, 
+or mathematical symbols in the abstract.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Power system transients, electromagnetic transients, EMT simulation,
+insulation coordination, keyword five.
+\end{IEEEkeywords}
+
+%% ============================================================
+\section{Introduction}
+\label{sec:intro}
+
+\IEEEPARstart{T}{his} section should introduce the problem addressed by
+the paper, review relevant prior work with citations
+\cite{dommel1969digital,ametani2015power}, and clearly state the contribution and
+organization of the paper. IPST papers are typically limited to a
+maximum of seven (7) pages, including figures, tables, and references,
+unless the (future) IPST 2027 call for papers states otherwise.
+
+Citations can also be given in-line, e.g. as shown by Author et al.
+in \cite{example2020}.
+
+\section{Methodology}
+\label{sec:method}
+
+Describe the modeling approach, simulation tool (e.g. EMT program),
+network/system under study, and any assumptions made.
+
+\subsection{Sub-section Example}
+
+Use subsections to organize the methodology into logical parts, e.g.
+system modeling, simulation setup, and validation procedure.
+
+\subsection{Equations}
+
+Equations should be numbered consecutively, with the equation number in
+parentheses flush right:
+\begin{equation}
+  v(t) = V_m \sin(\omega t + \varphi)
+  \label{eq:example}
+\end{equation}
+Refer to equations in text as, e.g., ``as shown in \eqref{eq:example}''.
+
+\section{Case Studies and Results}
+\label{sec:results}
+
+Present and discuss simulation or experimental results, using figures and
+tables as needed.
+
+\subsection{Figures}
+
+Figures should be centered, with the caption placed below the figure, as
+shown in Fig.~\ref{fig:example}. Use vector graphics (PDF/EPS) whenever
+possible for clarity. The example below plots a standard double-exponential
+lightning impulse voltage waveform (IEC 60060-1, 1.2/50~\textmu s), a
+representative EMT case study output for insulation coordination studies.
+
+\begin{figure}[!t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/fig_transient_waveform.pdf}
+  \caption{Simulated 1.2/50~\textmu s standard lightning impulse voltage
+  waveform, normalized to 1~p.u. peak. The front time $T_1$ and time to
+  half-value $T_2$ are defined per IEC 60060-1.}
+  \label{fig:example}
+\end{figure}
+
+\subsection{Tables}
+
+Table captions should be placed above the table (IEEEtran numbers tables
+using Roman numerals automatically), as shown in Table~\ref{tab:example}.
+The values below correspond to the waveform plotted in
+Fig.~\ref{fig:example}.
+
+\begin{table}[!t]
+  \centering
+  \caption{Simulated Lightning Impulse Waveform Parameters}
+  \label{tab:example}
+  \begin{tabular}{lcc}
+    \toprule
+    Parameter & Value & Unit \\
+    \midrule
+    Peak voltage, $V_p$       & 1.00  & p.u. \\
+    Front time, $T_1$         & 1.21  & \textmu s \\
+    Time to half-value, $T_2$ & 50.0  & \textmu s \\
+    Decay coefficient, $\alpha$ & 0.0146 & 1/\textmu s \\
+    Rise coefficient, $\beta$   & 2.467  & 1/\textmu s \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{Discussion}
+\label{sec:discussion}
+
+Discuss the significance of the results, comparisons with prior work, and
+practical implications for power system transient analysis.
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+Summarize the main findings and contributions of the paper, and suggest
+directions for future work.
+
+\section*{Acknowledgment}
+
+The authors would like to thank \{individuals/institutions\} for their
+support. Acknowledge any technical or editorial assistance that does not
+qualify the contributor for authorship.
+
+
+%% ============================================================
+%% Bibliography
+%% Replace with your own .bib file and citation keys, or list
+%% references manually below using \bibitem. IEEE style uses
+%% numbered, bracketed citations listed in order of appearance.
+%% ============================================================
+%% alternatively use JabRef or Zotero to manage .bib files
+%% \bibliographystyle{IEEEtran}
+%% \bibliography{ref} -- include here your .bib files
+ 
+\begin{thebibliography}{99}
+
+\bibitem{dommel1969digital}
+H.~W. Dommel, ``Digital computer solution of electromagnetic transients in
+single- and multiphase networks,'' \emph{IEEE Trans. Power App. Syst.},
+vol.~PAS-88, no.~4, pp.~388--399, Apr. 1969.
+
+\bibitem{ametani2015power}
+A.~Ametani, N.~Nagaoka, Y.~Baba, and T.~Ohno, \emph{Power System Transients:
+	Theory and Applications}. Boca Raton, FL, USA: CRC Press, 2015.
+
+\end{thebibliography}
+
+
+\end{document}
